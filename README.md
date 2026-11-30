@@ -39,6 +39,9 @@ Abra `http://127.0.0.1:4173`. O protótipo foi desenhado em 1024 x 600, mas se
 adapta a outras telas. Os controles de Wi-Fi, Bluetooth e projeção simulam a
 máquina de estados que depois será ligada aos serviços reais.
 
+Para instalar essa interface no Android atual da central, sem substituir o
+sistema, gere o APK e siga [docs/instalacao-android-apk.md](docs/instalacao-android-apk.md).
+
 Antes de instalar em uma central, conclua os três portões descritos em
 [docs/validacao-funcional.md](docs/validacao-funcional.md): testes automatizados,
 revisão visual/touch e integração com o hardware real.

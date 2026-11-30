@@ -1,6 +1,7 @@
 build/
 output/
 node_modules/
+android/.gradle/
 *.log
 .DS_Store
 Thumbs.db

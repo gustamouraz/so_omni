@@ -1,0 +1,23 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'br.com.soomni.prototype'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'br.com.soomni.prototype'
+        minSdk 26
+        targetSdk 29
+        versionCode 1
+        versionName '0.2.1'
+    }
+
+    sourceSets {
+        main {
+            // Keep the APK content in sync with the browser prototype.
+            assets.srcDirs += [file('../../prototype/src'), file('../../assets')]
+        }
+    }
+}
