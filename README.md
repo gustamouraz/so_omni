@@ -42,6 +42,10 @@ máquina de estados que depois será ligada aos serviços reais.
 Para instalar essa interface no Android atual da central, sem substituir o
 sistema, gere o APK e siga [docs/instalacao-android-apk.md](docs/instalacao-android-apk.md).
 
+Se o navegador da central não conseguir instalar o APK oficial do Dashwheel,
+use o [instalador auxiliar](tools/dashwheel-installer/README.md), que baixa o
+arquivo original, verifica seu hash e mostra o resultado do Android.
+
 Antes de instalar em uma central, conclua os três portões descritos em
 [docs/validacao-funcional.md](docs/validacao-funcional.md): testes automatizados,
 revisão visual/touch e integração com o hardware real.

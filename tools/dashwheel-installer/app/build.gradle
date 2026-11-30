@@ -1,0 +1,16 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'br.com.soomni.dashwheelinstaller'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'br.com.soomni.dashwheelinstaller'
+        minSdk 26
+        targetSdk 29
+        versionCode 1
+        versionName '1.0'
+    }
+}
